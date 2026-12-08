@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+    <title>Shopping Cart - Gleamhaus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        Welcome to Gleamhaus - Happy Shopping!
+    </div>
+
+    <!-- Header -->
+    <nav>
+       
+        <div class="upper_nave"> 
+            <div class="left_nav_upper">
+            <div class="nav_small_header">
+                
+            
+            <div class="nav_icon" id="menu_btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            </div>
+            <div class="logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            </div>
+            <div class="search_icon">
+                <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+            </div>
+            <div class="cart_icon">
+                <i class="fa-regular fa-user"></i>
+                <div class="hert">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="heart_count">0</span>
+                </div>
+                
+                <div class="cart">
+                    <a href="#">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart_text">Cart</span>
+                    <span class="cart_count">2</span>
+                        </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="nav_small">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./shop.html">shop</a></li>
+                    <li><a href="./categories.html">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">login</a></li>
+                </ul>
+            </div>
+        <div class="lower_nav">
+            <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./shop.html">shop</a></li>
+                    <li><a href="./categories.html">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html" >login</a></li>
+                </ul>
+
+        </div>
+        <div class="search_lower">
+            <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+        </div>
+    </nav>
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <h2>Shopping Cart</h2>
+        <p>Home / <span>Cart</span></p>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="section">
+
+        <h2 class="cart-title">Your Shopping Cart</h2>
+
+        <div class="cart-layout">
+
+            <!-- Products -->
+            <div class="cart-products">
+
+                <div class="cart-header">
+                    <span>Product</span>
+                    <span>Price</span>
+                    <span>Quantity</span>
+                    <span>Total</span>
+                </div>
+
+                <!-- Product 1 -->
+                <div class="cart-item">
+
+                    <div class="cart-product-info">
+                        <img
+                        src="./img/aura-wireless-headphones.png"
+                        alt="Pipe Cutter">
+
+                        <div>
+                            <h3>Aura Wireless Headphones</h3>
+                            <p>Audio & Tech</p>
+                        </div>
+                    </div>
+
+                    <span>$54.00</span>
+
+                    <input type="number" value="1" min="1">
+
+                    <strong>$54.00</strong>
+
+                </div>
+
+                <!-- Product 2 -->
+                <div class="cart-item">
+
+                    <div class="cart-product-info">
+                        <img
+                        src="./img/category-home-living.png"
+                        alt="Adjustable Wrench">
+
+                        <div>
+                            <h3>Adjustable Wrench</h3>
+                            <p>Hand Tools</p>
+                        </div>
+                    </div>
+
+                    <span>$99.00</span>
+
+                    <input type="number" value="1" min="1">
+
+                    <strong>$99.00</strong>
+
+                </div>
+<!--                
+            <div class="cart-item">
+
+                <div class="cart-product-info">
+                    <img src="C:\Users\hp\Desktop\GLEAMHAUS\photo\photo3.jfif"
+                        alt="Hand Tools">
+
+                    <div>
+                        <h3>Hand Tool Set</h3>
+                        <p>Professional Tools</p>
+                    </div>
+                </div>
+
+                <span>$45.00</span>
+                <input type="number" value="1" min="1">
+                <strong>$45.00</strong>
+
+            </div>
+
+          
+            <div class="cart-item">
+
+                <div class="cart-product-info">
+                    <img src="C:\Users\hp\Desktop\GLEAMHAUS\photo\photo4.jfif"
+                        alt="Screwdriver">
+
+                    <div>
+                        <h3>Professional Screwdriver</h3>
+                        <p>Tools & Equipment</p>
+                    </div>
+                </div>
+
+                <span>$75.00</span>
+                <input type="number" value="1" min="1">
+                <strong>$75.00</strong>
+
+            </div>
+
+    
+            <div class="cart-item">
+
+                <div class="cart-product-info">
+                    <img src="C:\Users\hp\Desktop\GLEAMHAUS\photo\photo5.jfif"
+                        alt="Power Drill">
+
+                    <div>
+                        <h3>Power Drill</h3>
+                        <p>Power Tools</p>
+                    </div>
+                </div>
+
+                <span>$120.00</span>
+                <input type="number" value="1" min="1">
+                <strong>$120.00</strong>
+
+            </div>
+            
+            <div class="cart-item">
+
+                <div class="cart-product-info">
+                    <img src="C:\Users\hp\Desktop\GLEAMHAUS\photo\photo6.jfif"
+                        alt="Hilti">
+
+                    <div>
+                        <h3>Hilti</h3>
+                        <p>Power Tools</p>
+                    </div>
+                </div>
+
+                <span>$200.00</span>
+                <input type="number" value="1" min="1">
+                <strong>$200.00</strong>
+
+            </div> -->
+                <a href="./shop.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+
+                <h2>Cart Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$593.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span>$0.00</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong>$593.00</strong>
+                </div>
+
+                <button class="checkout-button">
+                    PROCEED TO CHECKOUT
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    
+    <footer>
+        <div class="all_list_footer">
+
+        
+        <div class="footer_left">
+            <div class="footer_logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            <p>NOVA STORE curates premium audio & tech, home & living and fashion essentials — thoughtfully chosen, fairly priced, and delivered to your door anywhere in Egypt</p>
+            <div class="social_icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+        <div class="footer_tow">
+            <ul>
+                <p>Quick Links</p>
+                <li><a href="">shop All
+                </a></li>
+                <li><a href="">Categories</a></li>
+                <li><a href="">offers</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+
+        </div>
+        <div class="footer_three">
+            <ul>
+                <p>Customer Service</p>
+                <li><a href="">Help Center</a></li>
+                <li><a href="">Returns</a></li>
+                <li><a href="">Product Recalls</a></li>
+                <li><a href="">Accessibility</a></li>
+                <li><a href="">Contact Us</a></li>
+
+        </div>
+        <div class="footer_four">
+            <ul>
+                <p>Contact Us</p>
+                <li><i class="fa-solid fa-location-dot"></i><a href="">+20 100 000 0000</a></li>
+                <li><i class="fa-solid fa-envelope"></i><a href="">support@novastore.com</a></li>
+                <li><i class="fa-solid fa-map-marker-alt"></i><a href="">123 Main Street, Cairo, Egypt</a></li>
+
+        </div>
+        <div class="right">
+            <p>Newsletter</p>
+            <input type="text" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+
+        </div>
+        </div>
+        <div class="copy_right">
+            <p>© 2024 Nova Store. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+
+</body>
+</html>

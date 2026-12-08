@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories — NOVA STORE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav>
+       
+        <div class="upper_nave"> 
+            <div class="left_nav_upper">
+            <div class="nav_small_header">
+                
+            
+            <div class="nav_icon" id="menu_btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            </div>
+            <div class="logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            </div>
+            <div class="search_icon">
+                <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+            </div>
+            <div class="cart_icon">
+                <i class="fa-regular fa-user"></i>
+                <div class="hert">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="heart_count">0</span>
+                </div>
+                
+                <div class="cart">
+                    <a href="">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart_text">Cart</span>
+                    <span class="cart_count">2</span>
+                        </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="nav_small">
+                <ul>
+                    <li><a href="./index.html" >Home</a></li>
+                    <li><a href="./shop.html">shop</a></li>
+                    <li><a href="./categories.html"class="active">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">login</a></li>
+                </ul>
+            </div>
+        <div class="lower_nav">
+            <ul>
+                    <li><a href="./index.html" >Home</a></li>
+                    <li><a href="./shop.html">shop</a></li>
+                    <li><a href="./categories.html"class="active">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">login</a></li>
+                </ul>
+
+        </div>
+        <div class="search_lower">
+            <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+        </div>
+    </nav>
+  <!-- سكشن 1: بانر الصفحة -->
+  <section id="categories-banner" class="page-banner">
+    <div class="container">
+      <div class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html">Home</a>
+        <span >&rsaquo;</span>
+        <span>Categories</span>
+      </div>
+      <span class="banner-eyebrow">Browse</span>
+      <h1>Shop by category</h1>
+      <p>Three carefully edited collections, each with a small number of products we genuinely love.</p>
+    </div>
+  </section>
+
+  <!-- سكشن 2: Audio & Tech -->
+  <section id="cat-audio-tech" class="category-section" aria-labelledby="heading-audio-tech">
+    <div class="container">
+      <div class="category-banner">
+        <div class="category-banner-img">
+          <img src="/img/category-audio-tech.png" alt="Audio & Tech collection">
+        </div>
+        <div class="category-banner-body">
+          <span class="cat-count">4 Products</span>
+          <h2 id="heading-audio-tech">Audio &amp; Tech</h2>
+          <p class="cat-tagline">Sound and smart gear for every day</p>
+          <p class="cat-desc">
+            Headphones, earbuds, wearables and speakers tuned for long commutes, focused work and weekend escapes.
+          </p>
+          <a href="/catalogue/category?c=audio-tech" class="cat-btn">
+            <span>Shop Audio &amp; Tech</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/img/aura-wireless-headphones.png" target="_blank">
+              <img src="/img/aura-wireless-headphones.png" alt="Aura Wireless Headphones">
+            </a>
+            <div class="badges">
+              <span class="badge badge-discount">-18%</span>
+              <span class="badge badge-seller">Best Seller</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Aura Wireless Headphones to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Audio &amp; Tech</span>
+            <h3><a href="/product/aura-wireless-headphones">Aura Wireless Headphones</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="score">4.8</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">4,850 EGP</span>
+              <span class="price-was">5,900 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/pulse-pro-earbuds">
+              <img src="img/pulse-pro-earbuds.png" alt="Pulse Pro Earbuds">
+            </a>
+            <div class="badges">
+              <span class="badge badge-seller">Best Seller</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Pulse Pro Earbuds to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Audio &amp; Tech</span>
+            <h3><a href="/product/pulse-pro-earbuds">Pulse Pro Earbuds</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.6</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">2,299 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/orbit-smart-watch">
+              <img src="img/orbit-smart-watch.png" alt="Orbit Smart Watch">
+            </a>
+            <div class="badges">
+              <span class="badge badge-new">New</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Orbit Smart Watch to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Audio &amp; Tech</span>
+            <h3><a href="/product/orbit-smart-watch">Orbit Smart Watch</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.7</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">6,499 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/echo-portable-speaker">
+              <img src="img/echo-portable-speaker.png" alt="Echo Portable Speaker">
+            </a>
+            <div class="badges">
+              <span class="badge badge-discount">-21%</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Echo Portable Speaker to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Audio &amp; Tech</span>
+            <h3><a href="/product/echo-portable-speaker">Echo Portable Speaker</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.5</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">1,899 EGP</span>
+              <span class="price-was">2,400 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- سكشن 3: Home & Living -->
+  <section id="cat-home-living" class="category-section" aria-labelledby="heading-home-living">
+    <div class="container">
+      <div class="category-banner banner-reverse">
+        <div class="category-banner-img">
+          <img src="/img/category-home-living.png" alt="Home & Living collection">
+        </div>
+        <div class="category-banner-body">
+          <span class="cat-count">4 Products</span>
+          <h2 id="heading-home-living">Home &amp; Living</h2>
+          <p class="cat-tagline">Calm, crafted pieces for your space</p>
+          <p class="cat-desc">
+            Handmade ceramics, warm lighting, Egyptian linen and slow-coffee rituals that make a house feel like home.
+          </p>
+          <a href="/catalogue/category?c=home-living" class="cat-btn">
+            <span>Shop Home &amp; Living</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/terra-ceramic-vase">
+              <img src="img/terra-ceramic-vase.png" alt="Terra Ceramic Vase">
+            </a>
+            <div class="badges">
+              <span class="badge badge-new">New</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Terra Ceramic Vase to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Home &amp; Living</span>
+            <h3><a href="/product/terra-ceramic-vase">Terra Ceramic Vase</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="score">4.9</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">690 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/lumen-table-lamp">
+              <img src="img/lumen-table-lamp.png" alt="Lumen Table Lamp">
+            </a>
+            <div class="badges">
+              <span class="badge badge-discount">-19%</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Lumen Table Lamp to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Home &amp; Living</span>
+            <h3><a href="/product/lumen-table-lamp">Lumen Table Lamp</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.7</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">1,450 EGP</span>
+              <span class="price-was">1,800 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/nile-linen-cushion-set">
+              <img src="img/nile-linen-cushion-set.png" alt="Nile Linen Cushion Set">
+            </a>
+            <div class="badges">
+              <span class="badge badge-discount">-23%</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Nile Linen Cushion Set to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Home &amp; Living</span>
+            <h3><a href="/product/nile-linen-cushion-set">Nile Linen Cushion Set</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.6</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">480 EGP</span>
+              <span class="price-was">620 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/brew-pour-over-set">
+              <img src="img/brew-pour-over-set.png" alt="Brew Pour-Over Set">
+            </a>
+            <div class="badges">
+              <span class="badge badge-seller">Best Seller</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Brew Pour-Over Set to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Home &amp; Living</span>
+            <h3><a href="/product/brew-pour-over-set">Brew Pour-Over Set</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="score">4.8</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">840 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- سكشن 4: Fashion & Accessories -->
+  <section id="cat-fashion" class="category-section" aria-labelledby="heading-fashion">
+    <div class="container">
+      <div class="category-banner">
+        <div class="category-banner-img">
+          <img src="img/category-fashion.png" alt="Fashion & Accessories collection">
+        </div>
+        <div class="category-banner-body">
+          <span class="cat-count">4 Products</span>
+          <h2 id="heading-fashion">Fashion &amp; Accessories</h2>
+          <p class="cat-tagline">Everyday carry, made to last</p>
+          <p class="cat-desc">
+            Leather backpacks, polarized sunglasses, canvas sneakers and totes designed for the city and the coast.
+          </p>
+          <a href="/catalogue/category?c=fashion" class="cat-btn">
+            <span>Shop Fashion &amp; Accessories</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/atlas-leather-backpack">
+              <img src="/img/atlas-leather-backpack.png" alt="Atlas Leather Backpack">
+            </a>
+            <button type="button" class="wish-btn" aria-label="Save Atlas Leather Backpack to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fashion &amp; Accessories</span>
+            <h3><a href="/product/atlas-leather-backpack">Atlas Leather Backpack</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="score">4.8</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">3,200 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/dune-polarized-sunglasses">
+              <img src="/img/dune-polarized-sunglasses.png" alt="Dune Polarized Sunglasses" class="img-sold-out">
+            </a>
+            <button type="button" class="wish-btn" aria-label="Save Dune Polarized Sunglasses to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fashion &amp; Accessories</span>
+            <h3><a href="/product/dune-polarized-sunglasses">Dune Polarized Sunglasses</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.5</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">950 EGP</span>
+            </div>
+            <button type="button" class="cart-btn" >Add to Card </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/coast-canvas-sneakers">
+              <img src="img/coast-canvas-sneakers.png" alt="Coast Canvas Sneakers">
+            </a>
+            <div class="badges">
+              <span class="badge badge-discount">-20%</span>
+              <span class="badge badge-seller">Best Seller</span>
+            </div>
+            <button type="button" class="wish-btn" aria-label="Save Coast Canvas Sneakers to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fashion &amp; Accessories</span>
+            <h3><a href="/product/coast-canvas-sneakers">Coast Canvas Sneakers</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.6</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">1,690 EGP</span>
+              <span class="price-was">2,100 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-box">
+            <a href="/product/weave-cotton-tote">
+              <img src="/img/weave-cotton-tote.png" alt="Weave Cotton Tote">
+            </a>
+            <button type="button" class="wish-btn" aria-label="Save Weave Cotton Tote to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fashion &amp; Accessories</span>
+            <h3><a href="/product/weave-cotton-tote">Weave Cotton Tote</a></h3>
+            <div class="rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score">4.7</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">349 EGP</span>
+            </div>
+            <button type="button" class="cart-btn">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+    <footer>
+        <div class="all_list_footer">
+
+        
+        <div class="footer_left">
+            <div class="footer_logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            <p>NOVA STORE curates premium audio & tech, home & living and fashion essentials — thoughtfully chosen, fairly priced, and delivered to your door anywhere in Egypt</p>
+            <div class="social_icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+        <div class="footer_tow">
+            <ul>
+                <p>Quick Links</p>
+                <li><a href="">shop All
+                </a></li>
+                <li><a href="">Categories</a></li>
+                <li><a href="">offers</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+
+        </div>
+        <div class="footer_three">
+            <ul>
+                <p>Customer Service</p>
+                <li><a href="">Help Center</a></li>
+                <li><a href="">Returns</a></li>
+                <li><a href="">Product Recalls</a></li>
+                <li><a href="">Accessibility</a></li>
+                <li><a href="">Contact Us</a></li>
+
+        </div>
+        <div class="footer_four">
+            <ul>
+                <p>Contact Us</p>
+                <li><i class="fa-solid fa-location-dot"></i><a href="">+20 100 000 0000</a></li>
+                <li><i class="fa-solid fa-envelope"></i><a href="">support@novastore.com</a></li>
+                <li><i class="fa-solid fa-map-marker-alt"></i><a href="">123 Main Street, Cairo, Egypt</a></li>
+
+        </div>
+        <div class="right">
+            <p>Newsletter</p>
+            <input type="text" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+
+        </div>
+        </div>
+        <div class="copy_right">
+            <p>© 2024 Nova Store. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+
+</body>
+</html>

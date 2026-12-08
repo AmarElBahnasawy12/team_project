@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+    <title>NOVA store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+       
+        <div class="upper_nave"> 
+            <div class="left_nav_upper">
+            <div class="nav_small_header">
+                
+            
+            <div class="nav_icon" id="menu_btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            </div>
+            <div class="logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            </div>
+            <div class="search_icon">
+                <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+            </div>
+            <div class="cart_icon">
+                <i class="fa-regular fa-user"></i>
+                <div class="hert">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="heart_count">0</span>
+                </div>
+                
+                <div class="cart">
+                    <a href="./carts.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart_text">Cart</span>
+                    <span class="cart_count">2</span>
+                        </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="nav_small">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./shop.html">shop</a></li>
+                    <li><a href="./categories.html">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">login</a></li>
+                </ul>
+            </div>
+        <div class="lower_nav">
+            <ul>
+                    <li><a href="./index.html" >Home</a></li>
+                    <li><a href="./shop.html"class="active">shop</a></li>
+                    <li><a href="./categories.html">Categories</a></li>
+                    <!-- <li><a href="./offers.html">offers</a></li> -->
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">login</a></li>
+                </ul>
+
+        </div>
+        <div class="search_lower">
+            <input type="text" placeholder="Search Headphones, Earphones, Speakers, Smart Watches">
+                <button type="submit">Search</button>
+        </div>
+    </nav>
+    <div class="body_of_shop">
+<!-- ----------------------- -->
+    <div class="shop_body">
+        <div class="head_shop">
+            <div class="shop_nav_bage">
+                <a href="./index.html">Home </a>
+                <span> >  </span>
+                <a href="./shop.html" class="active">Shop</a>
+            </div>
+            <p>Product catalogue</p>
+            <h2>Shop the full collection</h2>
+            <span>Twelve carefully chosen products across three categories — filter, sort and find the piece that fits your day.</span>
+        </div>
+        <div class="shop_main_body">
+            <div class="panar_left">
+                <div class="search_shop_product">
+                    <p>search</p>
+                    <input type="text" placeholder="Search ...">
+                    <button type="submit">Search</button>
+                </div>
+                <div class="shop_carogry_left_banar">
+                    
+                    <p>Categories</p>
+                    <ul>
+                        <li>
+                            <label>
+                                <input type="radio" name="category" value="All Categories">
+                                All Categories
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="category" value="Audio & Tech">
+                                Audio & Tech
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="category" value="Home & Living">
+                                Home & Living
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="category" value="Fashion & Accessories">
+                                Fashion & Accessor
+                            </label>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="shop_left_banar_price">
+                    <p>Price</p>
+                    <ul>
+                        <li>
+                            <label>
+                                <input type="radio" name="price" value="All Price">
+                                All Price
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="price" value="$0 - $50">
+                                $0 - $50
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="price" value="$50 - $100">
+                                $50 - $100
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="price" value="$100 - $200">
+                                $100 - $200
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="price" value="$200+">
+                                $200+
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="catagory_shop_sortby">
+                    <p>Sort by</p>
+                    <ul>
+                        <li>
+                            <label>
+                                <input type="radio" name="sortby" value="Default">
+                                Default
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="sortby" value="Price: Low to High">
+                                Price: Low to High
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="sortby" value="Price: High to Low">
+                                Price: High to Low
+                            </label>
+                        </li>
+
+                        <li>
+                            <label>
+                                <input type="radio" name="sortby" value="Name: A to Z">
+                                Name: A to Z
+                            </label>
+                        </li>
+
+                    </ul>
+                </div>
+                
+                
+
+            </div>
+            <div class="panar_product">
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/aura-wireless-headphones.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Audio & Tech</p>
+                            <h3>Aura Wireless Headphones</h3>
+                            <p>Wireless, noise-cancelling headphones with 30-hour battery life.</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$99.99</p>
+                                <del>$149.99</del>
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card"> <a href="./product_1.html">view details</a> </button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/pulse-pro-earbuds.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Audio & Tech</p>
+                            <h3>Pulse Pro Earbuds</h3>
+                            <p>True wireless earbuds with ANC, IPX5 sweat resistance and a charging</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$55.99</p>
+                                <!-- <del>$149.99</del> -->
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card"> <a href="./product2.html">view details</a></button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/orbit-smart-watch.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Audio & Tech</p>
+                            <h3>Orbit Smart Watch</h3>
+                            <p>s smartwatch with built-in GPS, heart-rate tracking and Lorem ipsum dolor sit amet..</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$299.99</p>
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card"><a href="./product3.html">view details</a></button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/echo-portable-speaker.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Audio & Tech</p>
+                            <h3>Echo Portable Speaker</h3>
+                            <p>Wireless, noise-cancelling headphones with 30-hour battery life.</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$199.99</p>
+                                <del>$200.99</del>
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card">view details</button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/terra-ceramic-vase.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Home & Living</p>
+                            <h3>Terra Ceramic Vase</h3>
+                            <p>Hand-thrown stoneware vase with a matte sand glaze, made in Fayoum.....</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$99.99</p>
+                                <del>$149.99</del>
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card">view details</button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+                <div class="shop_card_product">
+                    <div class="img">
+                        <img src="./img/lumen-table-lamp.png" alt="">
+                    </div>
+                        <div class="shop_card_product_intext">
+                            <p>Audio & Tech</p>
+                            <h3>Aura Wireless Headphones</h3>
+                            <p>Wireless, noise-cancelling headphones with 30-hour battery life.</p>
+                            <div class="rack">
+                                <div class="rack_star">
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                    <span class="fa fa-star"></span>
+                                </div>
+                                
+                                <p>4.6 <span>(214 reviews)</span></p>
+
+                            </div>
+                            <div class="product_shop_pric_card">
+                                <p>$245.99</p>
+                                <del>$300.99</del>
+                                <span> in stock</span>
+                            </div>
+                            <div class="buttons_card_shop">
+                                <button class="view_btn_shop_card">view details</button>
+                                <button class="add_btn_shop_card"><i class="fa-solid fa-bag-shopping"></i> Add to cart</button>
+                            </div>
+                            
+                        </div>
+                        <div class="in_imag_card_shop">
+                            <a href="#" class="fa-regular fa-heart"></a>
+                        </div>
+                </div>
+
+            </div>
+        </div>
+
+        </div>
+        <div class="splider_shop_page">
+            <b><i class="fa-solid fa-chevron-left"></i>previous</b>
+            <span>1</span>
+            <span class="currant">2</span>
+            <span>3</span>
+            <b>next <i class="fa-solid fa-chevron-right"></i></b>
+
+    </div>
+
+
+
+    <footer>
+        <div class="all_list_footer">
+
+        
+        <div class="footer_left">
+            <div class="footer_logo">
+                <span class="icon_logo"><p>N</p></span>
+                <span class="logo_text">Nova <p>store</p></span>
+            </div>
+            <p>NOVA STORE curates premium audio & tech, home & living and fashion essentials — thoughtfully chosen, fairly priced, and delivered to your door anywhere in Egypt</p>
+            <div class="social_icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+        <div class="footer_tow">
+            <ul>
+                <p>Quick Links</p>
+                <li><a href="">shop All
+                </a></li>
+                <li><a href="">Categories</a></li>
+                <li><a href="">offers</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+
+        </div>
+        <div class="footer_three">
+            <ul>
+                <p>Customer Service</p>
+                <li><a href="">Help Center</a></li>
+                <li><a href="">Returns</a></li>
+                <li><a href="">Product Recalls</a></li>
+                <li><a href="">Accessibility</a></li>
+                <li><a href="">Contact Us</a></li>
+
+        </div>
+        <div class="footer_four">
+            <ul>
+                <p>Contact Us</p>
+                <li><i class="fa-solid fa-location-dot"></i><a href="">+20 100 000 0000</a></li>
+                <li><i class="fa-solid fa-envelope"></i><a href="">support@novastore.com</a></li>
+                <li><i class="fa-solid fa-map-marker-alt"></i><a href="">123 Main Street, Cairo, Egypt</a></li>
+
+        </div>
+        <div class="right">
+            <p>Newsletter</p>
+            <input type="text" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+
+        </div>
+        </div>
+        <div class="copy_right">
+            <p>© 2024 Nova Store. All rights reserved.</p>
+        </div>
+    </footer>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
